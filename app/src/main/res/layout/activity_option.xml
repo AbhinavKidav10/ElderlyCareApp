@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@drawable/bg"
+    tools:context=".OptionActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="ELDERLY CARE"
+        android:textColor="@color/dark_green"
+        android:textSize="32sp" />
+
+    <Button
+        android:id="@+id/loginButton"
+        android:textSize="30sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="serif-monospace"
+        android:textStyle="bold|italic"
+        android:text="Login"
+        android:backgroundTint="@color/dark_green"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/signupButton"
+        android:layout_width="wrap_content"
+        android:fontFamily="serif-monospace"
+        android:textSize="30sp"
+        android:textStyle="bold|italic"
+        android:backgroundTint="@color/dark_green"
+        android:layout_height="wrap_content"
+        android:text="Sign Up" />
+
+</LinearLayout>
